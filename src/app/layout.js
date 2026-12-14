@@ -26,18 +26,20 @@ export const metadata = {
 
   title: {
     default:
-      "Mohamed Asharaf VP | Front-End Developer | Next.js | React | GSAP | Three.js | TypeScript",
+      "Mohamed Asharaf VP | Full Stack Developer in Kerala, India",
     template: `%s | ${SITE_NAME}`,
   },
 
   description:
-    "Portfolio of Mohamed Asharaf VP, a Front-End Developer from Palakkad, Kerala. Specialized in React, Next.js, GSAP animations, Three.js, and modern UI development.",
+    "Mohamed Asharaf VP is a Full Stack Developer from Palakkad, Kerala, building websites, Shopify stores and web apps with React, Next.js and Node.js.",
 
   keywords: [
     "Mohamed Asharaf VP",
     "Asharaf VP",
-    "Front-End Developer",
-    "Frontend Developer Kerala",
+    "Full Stack Developer",
+    "Full Stack Developer Kerala",
+    "Shopify Developer",
+    "Node.js Developer",
     "React Developer",
     "Next.js Developer",
     "GSAP Developer",
@@ -66,9 +68,9 @@ export const metadata = {
     type: "website",
     locale: "en_US",
     url: SITE_URL,
-    title: "Mohamed Asharaf VP - Front-End Developer",
+    title: "Mohamed Asharaf VP - Full Stack Developer",
     description:
-      "Building scalable and modern web apps with React, Next.js, GSAP, and Three.js. View my projects and experience.",
+      "Websites, Shopify stores and web apps built with React, Next.js and Node.js. View my projects and experience.",
     siteName: `${SITE_NAME} Portfolio`,
   },
 

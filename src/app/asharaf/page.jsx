@@ -2,7 +2,7 @@ import Link from "next/link";
 
 export const metadata = {
   title: "Asharaf | Portfolio",
-  description: "Asharaf - Frontend Developer Portfolio",
+  description: "Asharaf - Full Stack Developer Portfolio",
 };
 
 export default function AsharafPage() {
@@ -12,7 +12,7 @@ export default function AsharafPage() {
         <h1 className="text-5xl font-bold">Hi, I’m Asharaf</h1>
 
         <p className="text-lg opacity-70">
-          Frontend Developer • React • Next.js • Three.js
+          Full Stack Developer • React • Next.js • Node.js
         </p>
 
         <p className="text-base opacity-60">

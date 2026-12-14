@@ -27,7 +27,7 @@ export default function OpengraphImage() {
             color: "#ccff00",
           }}
         >
-          Front End Developer
+          Full Stack Developer
         </div>
         <div
           style={{
@@ -54,7 +54,7 @@ export default function OpengraphImage() {
           Asharaf<span style={{ color: "#ccff00" }}>.</span>
         </div>
         <div style={{ marginTop: 40, fontSize: 30, opacity: 0.6 }}>
-          React · Next.js · GSAP · Three.js · TypeScript
+          React · Next.js · Node.js · Shopify · TypeScript
         </div>
       </div>
     ),
