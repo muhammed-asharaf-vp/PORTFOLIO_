@@ -69,7 +69,7 @@ export default function Footer() {
       {/* ---------------- SOCIAL LINKS ---------------- */}
       <div className="mt-14 md:mt-20 flex flex-wrap justify-center gap-4 md:gap-16 text-xs md:text-sm font-bold uppercase tracking-widest">
         <SocialLink
-          href="https://www.linkedin.com/in/mohamed-asharaf-vp-63790a36b/"
+          href="https://www.linkedin.com/in/mohamedasharafvp/"
           label="LinkedIn"
         />
         <SocialLink
