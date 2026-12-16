@@ -13,13 +13,37 @@ const WORK = [
     title: "Orbit",
     line: "Built a full-stack project and task management platform for a creative agency.",
     link: "https://orbit.toruss.agency/",
-    img: null,
+    img: "orbit",
+  },
+  {
+    title: "Toruss Studio Website",
+    line: "Building the studio's own website and case-study archive with Next.js, GSAP, and an AVIF/video media pipeline (ongoing).",
+    link: "https://toruss.studio/",
+    img: "toruss",
   },
   {
     title: "The Spanish Alchemist",
     line: "Developed and redesigned a Shopify e-commerce storefront for a Spanish D2C skincare brand.",
     link: "https://thespanishalchemist.com/",
     img: "tsa-v3",
+  },
+  {
+    title: "Paperpoet",
+    line: "Built a WooCommerce art and print store with a custom block theme and Cashfree payments.",
+    link: "https://paperpoet.store/",
+    img: "paperpoet",
+  },
+  {
+    title: "TSA Lot Label Printer",
+    line: "Built a Web Bluetooth label printing and lot traceability app for a skincare production line.",
+    link: null,
+    img: "labels",
+  },
+  {
+    title: "Sitefolio",
+    line: "Built an internal agency workspace with an encrypted credentials vault and client project tracking.",
+    link: "https://sitefolioo.vercel.app/",
+    img: "sitefolio",
   },
   {
     title: "Oceanus Grandeur",
@@ -38,6 +62,12 @@ const WORK = [
     line: "Built a modern B2B website using Next.js, TypeScript, React.js, and Tailwind CSS.",
     link: "https://www.bm-materials.com/",
     img: "bestmountain",
+  },
+  {
+    title: "Carton Bear",
+    line: "Built a motion-heavy marketing website for a packaging brand with GSAP, Lenis, and CRT-style effects.",
+    link: "https://carton-bear-v1.vercel.app/",
+    img: "cartonbear",
   },
   {
     title: "Pulse Pariraksha",
